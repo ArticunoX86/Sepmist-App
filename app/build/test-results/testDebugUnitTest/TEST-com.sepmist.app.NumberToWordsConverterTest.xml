@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sepmist.app.NumberToWordsConverterTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-05T08:08:27" hostname="ASUS-TUF-GAMING" time="0.01">
+  <properties/>
+  <testcase name="testConvertThousands" classname="com.sepmist.app.NumberToWordsConverterTest" time="0.005"/>
+  <testcase name="testConvertZero" classname="com.sepmist.app.NumberToWordsConverterTest" time="0.0"/>
+  <testcase name="testConvertWithPaise" classname="com.sepmist.app.NumberToWordsConverterTest" time="0.004"/>
+  <testcase name="testConvertCrores" classname="com.sepmist.app.NumberToWordsConverterTest" time="0.001"/>
+  <testcase name="testConvertLakhs" classname="com.sepmist.app.NumberToWordsConverterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

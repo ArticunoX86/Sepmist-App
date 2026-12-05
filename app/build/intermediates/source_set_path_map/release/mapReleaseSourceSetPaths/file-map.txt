@@ -1,0 +1,60 @@
+com.sepmist.app-resValues-0 C:\Startup\SepMist App\app\build\generated\res\resValues\release
+com.sepmist.app-packageReleaseResources-1 C:\Startup\SepMist App\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.sepmist.app-packageReleaseResources-2 C:\Startup\SepMist App\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.sepmist.app-release-3 C:\Startup\SepMist App\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.sepmist.app-main-4 C:\Startup\SepMist App\app\src\main\res
+com.sepmist.app-release-5 C:\Startup\SepMist App\app\src\release\res
+com.sepmist.app-room-runtime-2.6.1-6 C:\Users\Asus\.gradle\caches\transforms-4\03daded7a002648ef0c56252c66234a4\transformed\room-runtime-2.6.1\res
+com.sepmist.app-lifecycle-viewmodel-savedstate-2.8.6-7 C:\Users\Asus\.gradle\caches\transforms-4\0647381161bf840863d52189fdaeaf32\transformed\lifecycle-viewmodel-savedstate-2.8.6\res
+com.sepmist.app-coil-base-2.7.0-8 C:\Users\Asus\.gradle\caches\transforms-4\0bb0002c3bd0efdab18a966607e63f90\transformed\coil-base-2.7.0\res
+com.sepmist.app-navigation-compose-2.8.2-9 C:\Users\Asus\.gradle\caches\transforms-4\14a5059f11b93d3b9efa0be0d42a4d63\transformed\navigation-compose-2.8.2\res
+com.sepmist.app-runtime-saveable-release-10 C:\Users\Asus\.gradle\caches\transforms-4\17c9e53a679734d17ec96de7378fb5f6\transformed\runtime-saveable-release\res
+com.sepmist.app-lifecycle-livedata-core-2.8.6-11 C:\Users\Asus\.gradle\caches\transforms-4\1a3feb82947432e7c7d872da3b3b5a96\transformed\lifecycle-livedata-core-2.8.6\res
+com.sepmist.app-sqlite-2.4.0-12 C:\Users\Asus\.gradle\caches\transforms-4\1dd459c6228bbd94710ec78dea4198e1\transformed\sqlite-2.4.0\res
+com.sepmist.app-ui-text-release-13 C:\Users\Asus\.gradle\caches\transforms-4\1f5cd1f273d3efbb775cdf906c6a576b\transformed\ui-text-release\res
+com.sepmist.app-ui-release-14 C:\Users\Asus\.gradle\caches\transforms-4\22db13c4ff6acdfd95e3116c6ecbb1cd\transformed\ui-release\res
+com.sepmist.app-material3-release-15 C:\Users\Asus\.gradle\caches\transforms-4\25b2fb358679010f4f6a936a18f9a595\transformed\material3-release\res
+com.sepmist.app-emoji2-1.3.0-16 C:\Users\Asus\.gradle\caches\transforms-4\2788b95c066771a3f281c648368bd80c\transformed\emoji2-1.3.0\res
+com.sepmist.app-lifecycle-runtime-release-17 C:\Users\Asus\.gradle\caches\transforms-4\27b31d3413e405b8581540f223c4a7d5\transformed\lifecycle-runtime-release\res
+com.sepmist.app-activity-1.9.3-18 C:\Users\Asus\.gradle\caches\transforms-4\28c4f7bc9658557f9ee4289bd7a343aa\transformed\activity-1.9.3\res
+com.sepmist.app-ui-geometry-release-19 C:\Users\Asus\.gradle\caches\transforms-4\29db6c415981c8f87e35004ac872845f\transformed\ui-geometry-release\res
+com.sepmist.app-startup-runtime-1.1.1-20 C:\Users\Asus\.gradle\caches\transforms-4\2fa60f2c734ec78f21da57480f3162fe\transformed\startup-runtime-1.1.1\res
+com.sepmist.app-activity-ktx-1.9.3-21 C:\Users\Asus\.gradle\caches\transforms-4\324cd5b8fe11e8d2b7ec156c4ef115be\transformed\activity-ktx-1.9.3\res
+com.sepmist.app-lifecycle-runtime-ktx-release-22 C:\Users\Asus\.gradle\caches\transforms-4\34ccc8c95892728122efbb7f960bf29b\transformed\lifecycle-runtime-ktx-release\res
+com.sepmist.app-material-icons-core-release-23 C:\Users\Asus\.gradle\caches\transforms-4\356b37f109f08e155373ab44d4852da2\transformed\material-icons-core-release\res
+com.sepmist.app-animation-core-release-24 C:\Users\Asus\.gradle\caches\transforms-4\358b57ff8b127f965cc17aecb6731924\transformed\animation-core-release\res
+com.sepmist.app-lifecycle-process-2.8.6-25 C:\Users\Asus\.gradle\caches\transforms-4\3a478681c7d38c1fdbfee41d610c65eb\transformed\lifecycle-process-2.8.6\res
+com.sepmist.app-lifecycle-runtime-compose-release-26 C:\Users\Asus\.gradle\caches\transforms-4\3e7325aef6e748c92002d8644889e564\transformed\lifecycle-runtime-compose-release\res
+com.sepmist.app-ui-graphics-release-27 C:\Users\Asus\.gradle\caches\transforms-4\4e7576df9aeed31f7989ea137bcf47ad\transformed\ui-graphics-release\res
+com.sepmist.app-core-ktx-1.13.1-28 C:\Users\Asus\.gradle\caches\transforms-4\500e4115c9f64f70712cd0344be03e3e\transformed\core-ktx-1.13.1\res
+com.sepmist.app-runtime-release-29 C:\Users\Asus\.gradle\caches\transforms-4\54dfb9c5b8288ddfa922d3335da5b921\transformed\runtime-release\res
+com.sepmist.app-ui-tooling-preview-release-30 C:\Users\Asus\.gradle\caches\transforms-4\55886ae9b20ad0ef66ddc2a09ea6a35d\transformed\ui-tooling-preview-release\res
+com.sepmist.app-datastore-release-31 C:\Users\Asus\.gradle\caches\transforms-4\636e041bd217cca98fc012365522f3c8\transformed\datastore-release\res
+com.sepmist.app-datastore-core-release-32 C:\Users\Asus\.gradle\caches\transforms-4\79505424752828e82777435052565333\transformed\datastore-core-release\res
+com.sepmist.app-lifecycle-viewmodel-release-33 C:\Users\Asus\.gradle\caches\transforms-4\7a9e3bc77b362688573a6b8878dd13e5\transformed\lifecycle-viewmodel-release\res
+com.sepmist.app-navigation-common-ktx-2.8.2-34 C:\Users\Asus\.gradle\caches\transforms-4\7d1731c260d0ecb8bbbf45db46fbdc91\transformed\navigation-common-ktx-2.8.2\res
+com.sepmist.app-customview-poolingcontainer-1.0.0-35 C:\Users\Asus\.gradle\caches\transforms-4\7dc176b9d0cee4b7dc6bad5046ddd390\transformed\customview-poolingcontainer-1.0.0\res
+com.sepmist.app-navigation-runtime-2.8.2-36 C:\Users\Asus\.gradle\caches\transforms-4\80d8bf23844c645c1a2f6eb759f2faff\transformed\navigation-runtime-2.8.2\res
+com.sepmist.app-savedstate-ktx-1.2.1-37 C:\Users\Asus\.gradle\caches\transforms-4\816da3cea6f6113d0a52e3fba1c0157c\transformed\savedstate-ktx-1.2.1\res
+com.sepmist.app-activity-compose-1.9.3-38 C:\Users\Asus\.gradle\caches\transforms-4\82c69c38d85853327656baade9cfffdd\transformed\activity-compose-1.9.3\res
+com.sepmist.app-ui-util-release-39 C:\Users\Asus\.gradle\caches\transforms-4\8ae73fe0b121ead7723cffa5da4f0c27\transformed\ui-util-release\res
+com.sepmist.app-sqlite-framework-2.4.0-40 C:\Users\Asus\.gradle\caches\transforms-4\9338ea6953c61219aa70500b030a4ddc\transformed\sqlite-framework-2.4.0\res
+com.sepmist.app-core-1.13.1-41 C:\Users\Asus\.gradle\caches\transforms-4\9a45c5ac7dce693be8c0a01c78ec6538\transformed\core-1.13.1\res
+com.sepmist.app-animation-release-42 C:\Users\Asus\.gradle\caches\transforms-4\9c12345738a9dc55ab5d0c3719a0ed55\transformed\animation-release\res
+com.sepmist.app-lifecycle-viewmodel-ktx-2.8.6-43 C:\Users\Asus\.gradle\caches\transforms-4\9de674158c7d9aec8e1799bfbfbb942c\transformed\lifecycle-viewmodel-ktx-2.8.6\res
+com.sepmist.app-profileinstaller-1.3.1-44 C:\Users\Asus\.gradle\caches\transforms-4\a1a33e5635b4b2b2d1ee526c3f157d78\transformed\profileinstaller-1.3.1\res
+com.sepmist.app-navigation-runtime-ktx-2.8.2-45 C:\Users\Asus\.gradle\caches\transforms-4\a30ad07c6bb5df3fb2da67394a0ae030\transformed\navigation-runtime-ktx-2.8.2\res
+com.sepmist.app-ui-unit-release-46 C:\Users\Asus\.gradle\caches\transforms-4\a33c0a3ad457564308136ed596ce4137\transformed\ui-unit-release\res
+com.sepmist.app-savedstate-1.2.1-47 C:\Users\Asus\.gradle\caches\transforms-4\a89c7c012b7287f5a182cf9e17b2acdb\transformed\savedstate-1.2.1\res
+com.sepmist.app-lifecycle-viewmodel-compose-release-48 C:\Users\Asus\.gradle\caches\transforms-4\a95d840b71824d5acdbb3d5a97f183b0\transformed\lifecycle-viewmodel-compose-release\res
+com.sepmist.app-navigation-common-2.8.2-49 C:\Users\Asus\.gradle\caches\transforms-4\b607705d7cdcb8c81c9fe453cc517f2e\transformed\navigation-common-2.8.2\res
+com.sepmist.app-room-ktx-2.6.1-50 C:\Users\Asus\.gradle\caches\transforms-4\bc94b4f4b59a066960cb283477796074\transformed\room-ktx-2.6.1\res
+com.sepmist.app-annotation-experimental-1.4.1-51 C:\Users\Asus\.gradle\caches\transforms-4\bd8fcee9e40bc3c718cc52e1e5935b27\transformed\annotation-experimental-1.4.1\res
+com.sepmist.app-material-icons-extended-release-52 C:\Users\Asus\.gradle\caches\transforms-4\c969d536e7234586d5ac72356b9ecc22\transformed\material-icons-extended-release\res
+com.sepmist.app-foundation-release-53 C:\Users\Asus\.gradle\caches\transforms-4\ca9587581fcef1d93c45f6354d0f7fa4\transformed\foundation-release\res
+com.sepmist.app-graphics-path-1.0.1-54 C:\Users\Asus\.gradle\caches\transforms-4\cb14e7d37a80e5733229476f22f185b5\transformed\graphics-path-1.0.1\res
+com.sepmist.app-datastore-preferences-release-55 C:\Users\Asus\.gradle\caches\transforms-4\cc8e886a1ae5cab8f198d2b0e964fea2\transformed\datastore-preferences-release\res
+com.sepmist.app-core-runtime-2.2.0-56 C:\Users\Asus\.gradle\caches\transforms-4\e08ce4da85fa19498d7fb615278173b1\transformed\core-runtime-2.2.0\res
+com.sepmist.app-appcompat-resources-1.6.1-57 C:\Users\Asus\.gradle\caches\transforms-4\e20337b743ec250f9a88be95a23bd2fb\transformed\appcompat-resources-1.6.1\res
+com.sepmist.app-material-ripple-release-58 C:\Users\Asus\.gradle\caches\transforms-4\eacff212108a6229207e501f3374b613\transformed\material-ripple-release\res
+com.sepmist.app-foundation-layout-release-59 C:\Users\Asus\.gradle\caches\transforms-4\f4501b1610a7024ff0f3cec071e24d22\transformed\foundation-layout-release\res

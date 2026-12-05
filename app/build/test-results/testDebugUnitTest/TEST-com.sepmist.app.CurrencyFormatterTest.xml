@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sepmist.app.CurrencyFormatterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-05T08:08:27" hostname="ASUS-TUF-GAMING" time="0.034">
+  <properties/>
+  <testcase name="testFormatInrBasic" classname="com.sepmist.app.CurrencyFormatterTest" time="0.033"/>
+  <testcase name="testFormatInrNullAndNegative" classname="com.sepmist.app.CurrencyFormatterTest" time="0.001"/>
+  <testcase name="testFormatInrIndianGrouping" classname="com.sepmist.app.CurrencyFormatterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
